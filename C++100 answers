@@ -1,0 +1,1687 @@
+```
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string word, line;
+
+    cin >> word;
+    cin.ignore();
+    getline(cin, line);
+
+    cout << "cin reads: " << word << endl;
+    cout << "getline reads: " << line << endl;
+
+    return 0;
+}	
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    double a, b;
+    cin >> a >> b;
+
+    cout << "Sum = " << a + b;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    char ch;
+    cin >> ch;
+
+    cout << "ASCII code = " << (int)ch;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int side;
+    cin >> side;
+
+    int perimeter = 4 * side;
+
+    cout << "Perimeter = " << perimeter << endl;
+    cout << "Double perimeter = " << perimeter * 2;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int length, width;
+    cin >> length >> width;
+
+    cout << "Area = " << length * width;
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    int base, exp;
+
+    cin >> base >> exp;
+
+    cout << base << "^" << exp << " = "
+         << pow(base, exp);
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+#define PI 3.14
+
+int main() {
+    double r;
+    cin >> r;
+
+    cout << "Area of circle = "
+         << PI * r * r;
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string text;
+
+    getline(cin, text);
+
+    cout << "You said: " << text;
+
+    return 0;
+}
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double num;
+
+    cin >> num;
+
+    cout << "Square root of "
+         << num << " = "
+         << sqrt(num);
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+
+    cin >> num;
+
+    if (num % 2 == 0)
+        cout << num << " is even";
+    else
+        cout << num << " is odd";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+
+    cin >> a >> b;
+
+    cout << a << " > " << b
+         << " is "
+         << (a > b ? "true" : "false")
+         << endl;
+
+    cout << "Squares: "
+         << a * a << " and "
+         << b * b;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+
+    cin >> a >> b;
+
+    cout << "Largest = "
+         << (a > b ? a : b);
+
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string name;
+    int age;
+
+    cin >> name >> age;
+
+    cout << "Hello "
+         << name
+         << ", you are "
+         << age
+         << " years old";
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+
+    cin >> a >> b >> c;
+
+    if (a < b) swap(a, b);
+    if (a < c) swap(a, c);
+    if (b < c) swap(b, c);
+
+    cout << "Sorted: "
+         << a << " "
+         << b << " "
+         << c;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "Size of int = "
+         << sizeof(int)
+         << " bytes";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "Result = "
+         << 5 * 4 + 2;
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string text;
+
+    getline(cin, text);
+
+    cout << "Number of characters: "
+         << text.length();
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "Result = "
+         << 2 + 3 * 4 / 2 - 1;
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double r;
+
+    cin >> r;
+
+    cout << "Area = "
+         << 3.14159 * r * r;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+
+    cin >> num;
+
+    cout << "Digit1 = " << num / 1000 << endl;
+    cout << "Digit2 = " << (num / 100) % 10 << endl;
+    cout << "Digit3 = " << (num / 10) % 10 << endl;
+    cout << "Digit4 = " << num % 10;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+    cin >> num;
+
+    cout << "Bitwise NOT of " << num << " = " << ~num;
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string feedback;
+
+    getline(cin, feedback);
+
+    cout << "Your feedback: " << feedback;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    float a, b, c;
+
+    cin >> a >> b >> c;
+
+    cout << "Average = " << (a + b + c) / 3;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+    cin >> num;
+
+    if (num % 5 == 0)
+        cout << "Divisible by 5";
+    else
+        cout << "Not divisible by 5";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+
+    cin >> a >> b;
+
+    cout << "The Smallest of "
+         << a << " and "
+         << b << " is: "
+         << (a < b ? a : b);
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+    cin >> num;
+
+    if (num >= 10 && num <= 20)
+        cout << num << " is in range [10,20]";
+    else
+        cout << num << " is not in range [10,20]";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+
+    cin >> a >> b >> c;
+
+    int largest = a;
+
+    if (b > largest)
+        largest = b;
+
+    if (c > largest)
+        largest = c;
+
+    cout << "Largest = " << largest;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string username;
+
+    cin >> username;
+
+    cout << "Welcome " << username;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int x;
+
+    x = 5;
+
+    cout << "Assignment: x = " << x << endl;
+    cout << "Comparison: (x == 5) is "
+         << ((x == 5) ? "true" : "false");
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+    cin >> num;
+
+    int reversed = 0;
+
+    reversed = reversed * 10 + num % 10;
+    num /= 10;
+
+    reversed = reversed * 10 + num % 10;
+    num /= 10;
+
+    reversed = reversed * 10 + num % 10;
+    num /= 10;
+
+    reversed = reversed * 10 + num % 10;
+
+    cout << "Reversed = " << reversed;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+
+    cin >> a >> b >> c;
+
+    int largest = (a > b)
+                    ? ((a > c) ? a : c)
+                    : ((b > c) ? b : c);
+
+    cout << "Largest = " << largest;
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <cstdlib>
+using namespace std;
+
+int main() {
+    int num;
+
+    cin >> num;
+
+    cout << "abs(" << num << ") = "
+         << abs(num);
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double degree;
+
+    cin >> degree;
+
+    double radian = degree * 3.14159265 / 180;
+
+    cout << "sin(" << degree << ") = "
+         << sin(radian);
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "Mohammad Ali";
+    
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string password;
+
+    cin >> password;
+
+    if (password.length() < 8)
+        cout << "Password is too short";
+    else
+        cout << "Password accepted";
+
+    return 0;
+}
+
+
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double num;
+
+    cin >> num;
+
+    double root = cbrt(num);
+
+    cout << root << " "
+         << root << " "
+         << root;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double num;
+
+    cin >> num;
+
+    cout << "Rounded = "
+         << round(num);
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+
+    cin >> num;
+
+    cout << "Square = "
+         << num * num
+         << ", Cube = "
+         << num * num * num;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+
+    cin >> a >> b;
+
+    cout << a << " & " << b
+         << " = " << (a & b)
+         << endl;
+
+    cout << a << " | " << b
+         << " = " << (a | b);
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int x = 10;
+
+    cout << "Address of x = "
+         << &x;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+    cin >> a >> b;
+
+    cout << "Product = " << a * b << endl;
+    cout << "Remainder = " << a % b;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+    cin >> num;
+
+    string binary = "";
+
+    while(num > 0) {
+        binary = char(num % 2 + '0') + binary;
+        num /= 2;
+    }
+
+    cout << "Binary = " << binary;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    unsigned int x = -5;
+
+    cout << "unsigned int with -5 = " << x;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+    cin >> n;
+
+    double sum = 0;
+
+    for(int i = 1; i <= n; i++) {
+        sum += 1.0 / i;
+    }
+
+    cout << "Sum of series = " << sum;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "Never Explain, Never Complain";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int age;
+    cin >> age;
+
+    if(age >= 18)
+        cout << "You can drive";
+    else
+        cout << "You cannot drive";
+
+    return 0;
+}
+
+#include <iostream>
+#include <climits>
+using namespace std;
+
+int main() {
+
+    cout << "Short min = " << SHRT_MIN << endl;
+    cout << "Short max = " << SHRT_MAX;
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <climits>
+using namespace std;
+
+int main() {
+
+    cout << "Short min = " << SHRT_MIN << endl;
+    cout << "Short max = " << SHRT_MAX;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+    cin >> num;
+
+    cout << "Digit: " << num % 10 << endl;
+    num /= 10;
+
+    cout << "Digit: " << num % 10 << endl;
+    num /= 10;
+
+    cout << "Digit: " << num % 10;
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string username;
+    string password;
+
+    cin >> username >> password;
+
+    if(username == "admin" && password == "1234")
+        cout << "Login successful";
+    else
+        cout << "Login failed";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "C:\\Folder";
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+int main() {
+
+    float f = 1.0f / 3.0f;
+    double d = 1.0 / 3.0;
+
+    cout << fixed;
+    cout << "float: " << setprecision(8) << f << endl;
+    cout << "double: " << setprecision(16) << d;
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    int num;
+    string text;
+
+    cin >> num;
+    cin.ignore();
+
+    getline(cin, text);
+
+    cout << "Number: " << num << endl;
+    cout << "Text: " << text;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a = 5, b = 10;
+
+    a = a ^ b;
+    b = a ^ b;
+    a = a ^ b;
+
+    cout << "After swap: a = "
+         << a << ", b = " << b;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+    cin >> num;
+
+    cout << (num > 0 ? "Positive" :
+            (num < 0 ? "Negative" : "Zero"));
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+
+    cin >> a >> b >> c;
+
+    cout << "Result = "
+         << (a + b) * c;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+    cin >> num;
+
+    for(int i = 1; i <= 10; i++) {
+        cout << i << " x "
+             << num << " = "
+             << i * num << endl;
+    }
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string address;
+
+    getline(cin, address);
+
+    cout << "Your address: "
+         << address;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    char ch;
+    cin >> ch;
+
+    if(ch >= 'A' && ch <= 'Z')
+        cout << "Uppercase";
+    else if(ch >= 'a' && ch <= 'z')
+        cout << "Lowercase";
+    else
+        cout << "Not an alphabet";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    double a, b, c;
+
+    cin >> a >> b >> c;
+
+    double avg = (a + b + c) / 3;
+
+    cout << "Average = " << avg;
+
+    if(avg > 50)
+        cout << ", Above average";
+
+    return 0;
+}
+
+
+
+#include <iostream>
+#include <string>
+#include <algorithm>
+using namespace std;
+
+int main() {
+    string num;
+
+    cin >> num;
+
+    reverse(num.begin(), num.end());
+
+    cout << "Reversed string = " << num;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+
+    cin >> num;
+
+    if(num >= 50 && num <= 100)
+        cout << num << " is between 50 and 100";
+    else
+        cout << num << " is not between 50 and 100";
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    double a, b;
+
+    cin >> a >> b;
+
+    cout << "Addition = " << a + b << endl;
+    cout << "Subtraction = " << a - b << endl;
+    cout << "Multiplication = " << a * b << endl;
+    cout << "Division = " << a / b;
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+
+    cin >> a >> b >> c;
+
+    if(a == 0 || b == 0 || c == 0)
+        cout << "At least one number is zero";
+    else
+        cout << "No number is zero";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "He said \"Never give up!!!\"";
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    double celsius;
+
+    cin >> celsius;
+
+    double fahrenheit = (celsius * 9 / 5) + 32;
+
+    cout << "Fahrenheit = " << fahrenheit;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "\a";
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    char ch;
+
+    cin >> ch;
+
+    cout << "Next character = "
+         << char(ch + 1);
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "A\tB\tC";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    double a, b, c, d;
+
+    cin >> a >> b >> c >> d;
+
+    double avg = (a + b + c + d) / 4;
+
+    cout << "Average = " << avg;
+
+    if(avg > 60)
+        cout << ", Above 60";
+    else
+        cout << ", Below 60";
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+
+    cin >> num;
+
+    switch(num) {
+        case 0: cout << "zero"; break;
+        case 1: cout << "one"; break;
+        case 2: cout << "two"; break;
+        case 3: cout << "three"; break;
+        case 4: cout << "four"; break;
+        case 5: cout << "five"; break;
+        default: cout << "Out of range";
+    }
+
+    return 0;
+}
+
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string text;
+
+    cin >> text;
+
+    cout << "Length = "
+         << text.length();
+
+    return 0;
+}
+
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+
+    cin >> a >> b;
+
+    cout << "Sum of squares = "
+         << (a * a + b * b);
+
+    return 0;
+}
+
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    int age = 20;
+    float salary = 1500.50;
+    char grade = 'A';
+
+    cout << "Age = " << age << endl;
+    cout << "Salary = " << salary << endl;
+    cout << "Grade = " << grade;
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+
+    cin >> num;
+
+    cout << "Remainder when divided by 3 = "
+         << num % 3;
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+
+    cin >> num;
+
+    for(int i = 2; i <= 10; i += 2) {
+        cout << num << " x "
+             << i << " = "
+             << num * i << endl;
+    }
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string text;
+
+    cin >> text;
+
+    cout << "Third character = "
+         << text[2];
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+
+    cin >> a >> b >> c;
+
+    cout << "Result = "
+         << (a % b) + (b % c);
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+
+    cin >> a >> b;
+
+    if(a > 0 && b > 0)
+        cout << "Both numbers are positive";
+    else
+        cout << "At least one number is not positive";
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+
+    cin >> num;
+
+    if(num >= 0 && num <= 100)
+        cout << "Between 0 and 100";
+    else
+        cout << "Out of range";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    double a, b, c, d;
+    cin >> a >> b >> c >> d;
+
+    double avg1 = (a + b) / 2;
+    double avg2 = (c + d) / 2;
+
+    cout << "Avg first two = " << avg1 << endl;
+    cout << "Avg last two = " << avg2 << endl;
+
+    if(avg1 > avg2)
+        cout << "First two larger";
+    else if(avg2 > avg1)
+        cout << "Last two larger";
+    else
+        cout << "Both averages are equal";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+    cin >> num;
+
+    if(num < 5 || num > 10)
+        cout << "Number is less than 5 or greater than 10";
+    else
+        cout << "Number is between 5 and 10";
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "Number of bits in int = "
+         << sizeof(int) * 8;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    const int x = 10;
+
+    // x = 20; // Compilation Error
+
+    cout << "x = " << x;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+    cin >> a >> b >> c;
+
+    bool result = (a < b) && (b < c) || (c < a);
+
+    cout << "Result = "
+         << (result ? "true" : "false");
+
+    return 0;
+}
+
+
+#include <iostream>
+#include <cfloat>
+using namespace std;
+
+int main() {
+
+    float x = FLT_TRUE_MIN;
+
+    cout << "Underflow: " << x;
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    double a, b;
+    cin >> a >> b;
+
+    if(b == 0)
+        cout << "Error: Division by zero";
+    else
+        cout << "Result = " << a / b;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double num;
+    cin >> num;
+
+    cout << "sqrt(" << num << ") = "
+         << sqrt(num);
+
+    return 0;
+}
+
+
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double a, b;
+    cin >> a >> b;
+
+    cout << "fmod("
+         << a << ", "
+         << b << ") = "
+         << fmod(a, b);
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double num;
+    cin >> num;
+
+    cout << "Square root of "
+         << num << " = "
+         << pow(num, 0.5);
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    short int x = 40000;
+
+    cout << "40000 in short int = "
+         << x;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double degree;
+    cin >> degree;
+
+    double radian = degree * 3.14159265 / 180.0;
+
+    cout << "sin(" << degree << ") = "
+         << sin(radian) << endl;
+
+    cout << "cos(" << degree << ") = "
+         << cos(radian);
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    int a;
+    double b;
+
+    cin >> a >> b;
+
+    cout << "abs(" << a << ") = "
+         << abs(a) << endl;
+
+    cout << "fabs(" << b << ") = "
+         << fabs(b);
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    int fact = 1;
+
+    for(int i = 1; i <= 5; i++)
+        fact *= i;
+
+    cout << "Factorial of 5 = "
+         << fact;
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    double a, b, c;
+
+    cin >> a >> b >> c;
+
+    double avg = (a + b + c) / 3;
+
+    cout << "Average = "
+         << avg;
+
+    return 0;
+}
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    double base, height;
+
+    cin >> base >> height;
+
+    cout << "Area = "
+         << 0.5 * base * height;
+
+    return 0;
+}
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "New Line Example\n";
+    cout << "A\tB\tC\n";
+    cout << "\"Double Quote\"\n";
+    cout << "Backslash: \\\n";
+    cout << "\'Single Quote\'\n";
+
+    cout << "ABCDE\bF\n";
+
+    cout << "12345\rABC\n";
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    int myVar = 10;
+    int myvar = 20;
+
+    cout << "myVar = "
+         << myVar << endl;
+
+    cout << "myvar = "
+         << myvar;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    long int number = 100000;
+
+    cout << "Number = "
+         << number;
+
+    return 0;
+}
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    cout << "===== Good Teacher Information =====" << endl;
+    cout << "Name: Ahmad Khan" << endl;
+    cout << "Specialization: Computer Science" << endl;
+    cout << "Years of Experience: 15" << endl;
+    cout << "Teaching Skills: Excellent Communication and Problem Solving" << endl;
+    cout << "Professional Ethics: Honest, Respectful, Responsible" << endl;
+    cout << "Additional Qualities: Patience, Leadership, Creativity" << endl;
+
+    return 0;
+}
+
+
+	
+```
